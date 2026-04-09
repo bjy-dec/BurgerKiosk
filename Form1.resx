@@ -121,7 +121,7 @@
   <data name="pictureBox2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAWkAAAFOCAYAAABE0uzAAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAAiFxJREFUeF7s3QVcVGnfxvGzruva3d1d2FhYgCAgIoJiYXejgo2CgEWpWEiHhISg
+        wAAADsABataJCQAAiFxJREFUeF7s3QVcVGnfxvGzruva3d1d2FhYgCAgIoJiYXejgo2CgEWpWEiHhISg
         IqAogord3aKCdPf//ZzrZhBH1tX3URd375+f7/u6mI/OXIxnzpwRiMfj8XilNkH6Azwej8crPfGR5vF4
         vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4
         vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4vFIcH2kej8crxfGR5vF4
@@ -709,7 +709,7 @@
   <data name="pictureBox3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAWkAAAFOCAYAAABE0uzAAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAA/7JJREFUeF7s3QVYXdnBNWD61ft1KtOZjrtb3D2BuLu7u7uSBBLcXYJDCCHBLThB
+        wAAADsABataJCQAA/7JJREFUeF7s3QVYXdnBNWD61ft1KtOZjrtb3D2BuLu7u7uSBBLcXYJDCCHBLThB
         gxMCwd3l4r7+56wDNzLT/l9n2mnaOSvPO9x7Ie1kcu7isM/e+yhAihQpUqS8sFF4/gUpUqRIkfLiRCpp
         KVKkSHmBI5W0FClSpLzAkUpaihQpUl7gSCUtRYoUKS9wpJKWIkWKlBc4UklLkSJFygscqaSlSJEi5QWO
         VNJSpEiR8gJHKmkpUqRIeYEjlbQUKVKkvMCRSlqKFClSXuBIJS1FihQpL3CkkpYiRYqUFzhSSUuRIkXK
@@ -2031,7 +2031,7 @@
   <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAWkAAAFECAYAAADlSc+mAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAA8GtJREFUeF7s3QdYVNf+PfxRY2I39pLYe6+x914Su8YWe1csYFdEsNAEpEpHEASk
+        wAAADsABataJCQAA8GtJREFUeF7s3QdYVNf+PfxRY2I39pLYe6+x914Su8YWe1csYFdEsNAEpEpHEASk
         SRMQQXrvvffee4fv+8zaMyRicm/u+//de03uWTyfJwITlMPMYmafffbmERcuXLhw+WLD6/gBLly4cOHy
         5YQraS5cuHD5gsOVNBcuXLh8weFKmgsXLly+4HAlzYULFy5fcLiS5sKFC5cvOFxJc+HChcsXHK6kuXDh
         wuULDlfSXLhw4fIFhytpLly4cPmCw5U0Fy5cuHzB4UqaCxcuXL7gcCXNhQsXLl9wuJLmwoULly84XElz
