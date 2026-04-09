@@ -1,7 +1,11 @@
+using System.Collections.Generic;
+
 namespace BurgerKiosk
 {
     public partial class Form1 : Form
     {
+        private List<Control> selectableControls;
+        private int currentSelectableIndex = -1;
         public Form1()
         {
             InitializeComponent();
@@ -23,6 +27,94 @@ namespace BurgerKiosk
             rdoChickenBurger.TabStop = false;
             // 폼의 활성 컨트롤을 제거하여 시작 시 어떤 항목도 선택되지 않도록 함
             this.ActiveControl = null;
+
+            // 키보드 입력을 폼에서 먼저 받도록 설정
+            this.KeyPreview = true;
+            // 선택 가능한 컨트롤 순서 지정 (화살표로 이동)
+            selectableControls = new List<Control>
+            {
+                rdoHamBurger,
+                rdoBulgogiBurger,
+                rdoChickenBurger,
+                chkPotato,
+                chkCola,
+                chkCheese,
+                chkSauce,
+                btnOrder,
+                btnClear
+            };
+            this.KeyDown += Form1_KeyDown;
+        }
+
+        private void Form1_KeyDown(object? sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Down || e.KeyCode == Keys.Right)
+            {
+                MoveToNextSelectable();
+                e.Handled = true;
+            }
+            else if (e.KeyCode == Keys.Up || e.KeyCode == Keys.Left)
+            {
+                MoveToPreviousSelectable();
+                e.Handled = true;
+            }
+            else if (e.KeyCode == Keys.Space)
+            {
+                if (currentSelectableIndex >= 0 && currentSelectableIndex < selectableControls.Count)
+                {
+                    var ctrl = selectableControls[currentSelectableIndex];
+                    if (ctrl is RadioButton rb)
+                    {
+                        rb.Checked = true;
+                    }
+                    else if (ctrl is CheckBox cb)
+                    {
+                        cb.Checked = !cb.Checked;
+                    }
+                    else if (ctrl is Button btn)
+                    {
+                        btn.PerformClick();
+                    }
+                    e.Handled = true;
+                }
+            }
+            else if (e.KeyCode == Keys.Enter)
+            {
+                // Enter키는 포커스된 버튼을 실행하거나, 현재 선택 인덱스가 버튼이면 실행
+                var focused = this.ActiveControl;
+                if (focused is Button focusedBtn)
+                {
+                    focusedBtn.PerformClick();
+                    e.Handled = true;
+                    return;
+                }
+
+                if (currentSelectableIndex >= 0 && currentSelectableIndex < selectableControls.Count)
+                {
+                    var ctrl = selectableControls[currentSelectableIndex];
+                    if (ctrl is Button btn)
+                    {
+                        btn.PerformClick();
+                        e.Handled = true;
+                    }
+                }
+            }
+        }
+
+        private void MoveToNextSelectable()
+        {
+            if (selectableControls == null || selectableControls.Count == 0) return;
+            currentSelectableIndex = (currentSelectableIndex + 1) % selectableControls.Count;
+            selectableControls[currentSelectableIndex].Focus();
+            this.ActiveControl = selectableControls[currentSelectableIndex];
+        }
+
+        private void MoveToPreviousSelectable()
+        {
+            if (selectableControls == null || selectableControls.Count == 0) return;
+            currentSelectableIndex = (currentSelectableIndex - 1 + selectableControls.Count) % selectableControls.Count;
+            selectableControls[currentSelectableIndex].Focus();
+            this.ActiveControl = selectableControls[currentSelectableIndex];
         }
 
         private void btnOrder_Click(object sender, EventArgs e)

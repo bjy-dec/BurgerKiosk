@@ -157,7 +157,7 @@
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(271, 307);
             groupBox1.TabIndex = 8;
-            groupBox1.TabStop = false;
+            groupBox1.TabStop = true;
             groupBox1.Text = "메뉴 선택";
             // 
             // pictureBox2
@@ -200,7 +200,7 @@
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(190, 265);
             groupBox2.TabIndex = 9;
-            groupBox2.TabStop = false;
+            groupBox2.TabStop = true;
             groupBox2.Text = "추가 옵션";
             // 
             // groupBox3
@@ -211,7 +211,7 @@
             groupBox3.Name = "groupBox3";
             groupBox3.Size = new Size(259, 283);
             groupBox3.TabIndex = 10;
-            groupBox3.TabStop = false;
+            groupBox3.TabStop = true;
             groupBox3.Text = "주문 내역";
             // 
             // lblTotalCost
